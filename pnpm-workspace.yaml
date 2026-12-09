@@ -2,6 +2,12 @@
 # This file exists only to hold pnpm settings, which pnpm reads from
 # here instead of from package.json.
 
+# Keeps pnpm-lock.yaml a single YAML document: GitHub's dependency graph (and
+# Dependabot) cannot read the package-manager boot document pnpm 12 writes
+# otherwise. CI (pnpm/action-setup) and the Dockerfile (corepack) install the
+# exact packageManager version.
+pmOnFail: ignore
+
 # @pierre/trees pins @pierre/theming 1.0.0 and @pierre/diffs pins 1.0.1. Two
 # copies give the two libraries two separate theme controllers, so the diff
 # and the file tree drift apart. 1.0.1 is a patch release and it accepts
