@@ -325,4 +325,5 @@ the asset store before the Worker runs — which is why the splat route does not
 catch it. The artifact is generated from `src/userscript.js` by
 `scripts/build-userscript.mjs`, which bundles its Paraglide messages and
 preserves the userscript metadata. Lint and format the source, not the generated
-artifact. See [I18N.md](I18N.md) for catalog ownership and localization checks.
+artifact. See [I18N.md](../../../I18N.md) for catalog ownership and localization
+checks.

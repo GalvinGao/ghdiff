@@ -261,7 +261,7 @@ row is for.
 It names no permissions. GitHub's own consent screen names every one the App
 asks for, it is the only authoritative statement of them, and a list here would
 be free to drift from the registration it described. The registration is written
-below instead.
+in the `ghdiff-ops` skill instead.
 
 A sign-in that fails has nowhere to draw a panel — the callback is a redirect —
 so `authFailureUrl` puts the reason on the address as `ghdiff_auth`, the screen

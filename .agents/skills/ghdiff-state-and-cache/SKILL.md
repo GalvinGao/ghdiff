@@ -40,8 +40,8 @@ has to go on reading across a deploy, and three of those keys are read before
 the first paint by a script in the document head. `src/lib/preferences.test.ts`
 is where a new codec proves it can refuse what an older build wrote. The
 watch-list offer's key is the one exception on record, written up with the offer
-itself above: it held a boolean for a single deploy, and refusing that boolean
-is what carries the browsers still holding one.
+itself in the `ghdiff-app-shell` skill: it held a boolean for a single deploy,
+and refusing that boolean is what carries the browsers still holding one.
 
 Two settings are not settings and stay where they are. The comments and the
 viewed-file marks a browser keeps are per target, they are content rather than a

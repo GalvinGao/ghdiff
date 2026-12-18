@@ -22,27 +22,27 @@ The design rules and the reasons behind them live in `.agents/skills/` (also
 reachable as `.claude/skills/`). **Before changing an area, load its skill**;
 when a change alters a rule, update the skill in the same commit.
 
-| Skill                            | Covers                                                                   |
-| -------------------------------- | ------------------------------------------------------------------------ |
-| `ghdiff-app-shell`               | routes, left bar, home page, watch list and offer, footer, tooltips      |
-| `ghdiff-userscript`              | the github.com button script                                             |
-| `ghdiff-theming`                 | accent, colour tokens, code fonts, colour scheme wipe                    |
-| `ghdiff-state-and-cache`         | jotai preferences, `AppDataProvider`, the cross-tab shared query cache   |
-| `ghdiff-pull-list`               | list grouping, stacks, scope tabs, status square                         |
-| `ghdiff-reviews-and-deployments` | verdicts, stack approve-and-next, GitHub errors, deployment menu         |
-| `ghdiff-server-and-data`         | RPC contract, diff/file routes, hydration, size limits, counter, logging |
-| `ghdiff-diff-overlays`           | whitespace marks, lenses, cron hints, Effect folds, Cmd+F search         |
-| `ghdiff-failures-and-copy`       | rate limits, 404 → `/setup`, how on-screen copy is written               |
-| `ghdiff-phone`                   | the <480px layout, sheets, touch menus, iOS zoom                         |
-| `ghdiff-filter`                  | presets, statuses, path query                                            |
-| `ghdiff-auth`                    | GitHub App sign-in, sealed cookie, refresh, sign-out, account panel      |
-| `ghdiff-comments-and-viewed`     | comments, conversation, agent prompt, issues, viewed marks and folds     |
-| `ghdiff-anchors-tree-panes`      | URL fragments, jumps, file tree, pane resizing, sidebar strips           |
-| `ghdiff-dialogs-and-motion`      | `Dialog`, focus landing, `AnimatedHeight`, skeletons                     |
-| `ghdiff-cli`                     | the local command and its security model                                 |
-| `ghdiff-ops`                     | Worker, GitHub App registration, env vars, CI, lint exceptions, deps     |
-| `high-quality-i18n`              | UI copy and translations (see also [I18N.md](I18N.md))                   |
-| `pr-visual-evidence`             | screenshots for replies and PRs                                          |
+| Skill                            | Covers                                                                 |
+| -------------------------------- | ---------------------------------------------------------------------- |
+| `ghdiff-app-shell`               | routes, left bar, home page, watch list and offer, footer, tooltips    |
+| `ghdiff-userscript`              | the github.com button script                                           |
+| `ghdiff-theming`                 | accent, colour tokens, code fonts, colour scheme wipe                  |
+| `ghdiff-state-and-cache`         | jotai preferences, `AppDataProvider`, the cross-tab shared query cache |
+| `ghdiff-pull-list`               | list grouping, stacks, scope tabs, status square                       |
+| `ghdiff-reviews-and-deployments` | verdicts, stack approve-and-next, GitHub errors, deployment menu       |
+| `ghdiff-server-and-data`         | RPC contract, diff/file routes, hydration, limits, highlighter workers |
+| `ghdiff-diff-overlays`           | whitespace marks, lenses, cron hints, Effect folds, Cmd+F search       |
+| `ghdiff-failures-and-copy`       | rate limits, 404 → `/setup`, how on-screen copy is written             |
+| `ghdiff-phone`                   | the <480px layout, sheets, touch menus, iOS zoom                       |
+| `ghdiff-filter`                  | presets, statuses, path query                                          |
+| `ghdiff-auth`                    | GitHub App sign-in, sealed cookie, refresh, sign-out, account panel    |
+| `ghdiff-comments-and-viewed`     | comments, conversation, agent prompt, issues, viewed marks and folds   |
+| `ghdiff-anchors-tree-panes`      | URL fragments, jumps, file tree, pane resizing, sidebar strips         |
+| `ghdiff-dialogs-and-motion`      | `Dialog`, focus landing, `AnimatedHeight`, skeletons                   |
+| `ghdiff-cli`                     | the local command and its security model                               |
+| `ghdiff-ops`                     | Worker, GitHub App registration, env vars, CI, lint exceptions, deps   |
+| `high-quality-i18n`              | UI copy and translations (see also [I18N.md](I18N.md))                 |
+| `pr-visual-evidence`             | screenshots for replies and PRs                                        |
 
 ## A UI change ends with a screenshot
 

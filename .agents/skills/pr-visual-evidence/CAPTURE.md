@@ -5,6 +5,9 @@ use deterministic fixtures, crop to the subject, and caption each panel.
 
 ## Storybook
 
+Keep fixture stories beside their components. Storybook has its own Vite config,
+and it must not load the app's Cloudflare or TanStack Start plugins.
+
 From the repository root:
 
 ```bash

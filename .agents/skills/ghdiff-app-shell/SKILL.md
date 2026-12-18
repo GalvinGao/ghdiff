@@ -104,8 +104,9 @@ store is no reason for a cap whose only effect would be to ask somebody twice.
 That key held a bare `true` or `false` for one deploy, and the codec refuses
 anything that is not an array, so a browser from that afternoon reads as the
 empty list and is offered the repository in front of it once more. One dialog,
-once. It is the one place the encoding rule below has been broken on purpose,
-and the alternative was a second key to remember a shape that outlived nothing.
+once. It is the one place the encoding rule in the `ghdiff-state-and-cache`
+skill has been broken on purpose, and the alternative was a second key to
+remember a shape that outlived nothing.
 
 It waits for the diff, which is why `ReviewScreen` mounts it and `AppShell` does
 not — `ready` is `patch.state === 'ready'`. A diff that would not load draws
