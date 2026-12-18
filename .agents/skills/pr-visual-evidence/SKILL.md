@@ -15,6 +15,11 @@ doesn't gets no image. The test is what a reviewer would see, not the file
 extension: a `messages/*.json` key changes on-screen copy, a Tailwind or theme
 change touches every screen.
 
+## Screenshots in a reply
+
+An agent turn that changes the screen ends with screenshots too, not only a PR.
+What to capture and how to describe it: [SCREENSHOTS.md](SCREENSHOTS.md).
+
 ## Capture
 
 Recipes and traps are in [CAPTURE.md](CAPTURE.md). Shoot the real component,
